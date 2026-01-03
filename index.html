@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Indy Car Guy | Pre-Owned Vehicles in Indiana</title>
+
+<!-- Facebook Pixel (replace PIXEL_ID when ready) -->
+<script>
+  !function(f,b,e,v,n,t,s)
+  {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+  n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];
+  s.parentNode.insertBefore(t,s)}(window, document,'script',
+  'https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', 'PIXEL_ID');
+  fbq('track', 'PageView');
+</script>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #0b0b0b;
+  color: #fff;
+}
+header {
+  text-align: center;
+  padding: 40px 20px;
+  background: linear-gradient(135deg,#000,#1a1a1a);
+}
+header img { max-width: 300px; }
+h1 { margin-top: 15px; }
+.highlight { color:#d4af37; font-weight:bold; }
+.cta a {
+  display:inline-block;
+  margin:10px;
+  padding:14px 26px;
+  background:#d4af37;
+  color:#000;
+  text-decoration:none;
+  border-radius:6px;
+  font-weight:bold;
+}
+section {
+  padding: 50px 20px;
+  max-width: 1100px;
+  margin:auto;
+}
+h2 { text-align:center; color:#d4af37; }
+.grid {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:20px;
+}
+.card {
+  background:#1a1a1a;
+  padding:25px;
+  border-radius:8px;
+  text-align:center;
+}
+form {
+  background:#1a1a1a;
+  padding:30px;
+  border-radius:8px;
+}
+input,textarea {
+  width:100%;
+  padding:12px;
+  margin:10px 0;
+  border-radius:5px;
+  border:none;
+}
+button {
+  width:100%;
+  padding:14px;
+  background:#d4af37;
+  color:#000;
+  font-weight:bold;
+  border:none;
+  border-radius:5px;
+}
+footer {
+  background:#000;
+  text-align:center;
+  padding:25px;
+  color:#aaa;
+}
+.lang-toggle {
+  margin-top:15px;
+  cursor:pointer;
+  color:#d4af37;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAkACQAAD/4QECRXhpZgAATU0AKgAAAAgABwEOAAIAAA...TRIMMED_FOR_DISPLAY..." alt="The Indy Car Guy Logo">
+
+<h1 id="title">The Indy Car Guy</h1>
+<p id="subtitle">Helping Real People Get Approved for Pre-Owned Vehicles</p>
+
+<div class="cta">
+<a href="tel:YOUR_PHONE_NUMBER">📞 Call Now</a>
+<a href="#contact">Get Approved</a>
+</div>
+
+<p class="highlight" id="spanish">Hablo Español 🇪🇸</p>
+<div class="lang-toggle" onclick="toggleLang()">Español / English</div>
+</header>
+
+<section>
+<h2 id="missionTitle">I’m Here for You</h2>
+<p id="missionText" style="text-align:center;">
+My goal is simple — help people across Indiana get into a reliable pre-owned vehicle,
+no matter their credit situation.
+</p>
+</section>
+
+<section>
+<h2 id="creditTitle">All Credit Situations Welcome</h2>
+<div class="grid">
+<div class="card">✔ Bad Credit</div>
+<div class="card">✔ No Credit</div>
+<div class="card">✔ Bankruptcy</div>
+<div class="card">✔ First-Time Buyer</div>
+<div class="card">✔ ITIN Welcome</div>
+<div class="card">✔ Rebuilding Credit</div>
+</div>
+</section>
+
+<section>
+<h2 id="vehiclesTitle">Vehicle Options</h2>
+<div class="grid">
+<div class="card">🚗 Sedans</div>
+<div class="card">🚙 SUVs</div>
+<div class="card">🛻 Trucks</div>
+<div class="card">⚡ Hybrids</div>
+</div>
+</section>
+
+<section>
+<h2 id="testimonialsTitle">What Customers Say</h2>
+<div class="grid">
+<div class="card">“He helped me when no one else would.”</div>
+<div class="card">“Fast approval and honest service.”</div>
+<div class="card">“Drove home the same day.”</div>
+</div>
+</section>
+
+<section id="contact">
+<h2 id="contactTitle">Contact Me</h2>
+<p style="text-align:center;">
+📍 Indiana<br>
+📞 YOUR_PHONE_NUMBER
+</p>
+
+<form onsubmit="sendLead(event)">
+<input type="text" id="name" placeholder="Your Name" required>
+<input type="tel" id="phone" placeholder="Phone Number" required>
+<textarea id="message" placeholder="What are you looking for?"></textarea>
+<button type="submit">Submit</button>
+</form>
+</section>
+
+<footer>
+© 2026 The Indy Car Guy
+</footer>
+
+<script>
+let spanish=false;
+function toggleLang(){
+spanish=!spanish;
+document.getElementById("subtitle").innerText = spanish ?
+"Ayudando a personas reales a obtener su próximo vehículo usado" :
+"Helping Real People Get Approved for Pre-Owned Vehicles";
+}
+
+function sendLead(e){
+e.preventDefault();
+const name=document.getElementById("name").value;
+const phone=document.getElementById("phone").value;
+const msg=document.getElementById("message").value;
+window.location.href =
+`mailto:YOUR_EMAIL?subject=New Car Lead&body=Name:${name}%0APhone:${phone}%0AMessage:${msg}`;
+alert("Thank you! I will contact you shortly.");
+}
+</script>
+
+</body>
+</html>
